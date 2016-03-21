@@ -1,1 +1,2 @@
 http://www.vogella.com/tutorials/android.html
+https://github.com/futurice/android-best-practices/blob/master/translations/Chinese/README.cn.md
